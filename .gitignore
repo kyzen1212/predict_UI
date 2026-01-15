@@ -1,0 +1,41 @@
+# Repo-level ignores (apply to everything under this repo)
+
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Build / coverage
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files (keep secrets out of git)
+.env*
+
+# Vercel
+.vercel/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Cursor / scratch dirs seen in this workspace
+tmpclaude-*
+
+# Misc workspace artifact seen at repo root
+_ul
+

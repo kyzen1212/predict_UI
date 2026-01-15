@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  /* Background colors */
+  --background: #0a0a0a;
+  --background-card: #111111;
+  --background-elevated: #1a1a1a;
+
+  /* Foreground colors */
+  --foreground: #fafafa;
+  --foreground-muted: #a1a1aa;
+  --foreground-subtle: #71717a;
+
+  /* Border colors */
+  --border: #27272a;
+  --border-subtle: #1f1f23;
+
+  /* Accent (single blue) */
+  --accent: #3b82f6;
+  --accent-muted: #1e3a5f;
+
+  /* Sentiment colors */
+  --sentiment-bullish: #22c55e;
+  --sentiment-bearish: #ef4444;
+  --sentiment-neutral: #71717a;
+
+  /* Confidence colors */
+  --confidence-high: #22c55e;
+  --confidence-medium: #f59e0b;
+  --confidence-low: #ef4444;
+
+  /* Chart colors */
+  --chart-bullish: #22c55e;
+  --chart-bearish: #ef4444;
+  --chart-grid: #27272a;
+  --chart-text: #a1a1aa;
+  --chart-accent: #3b82f6;
+
+  /* Animation durations */
+  --duration-fast: 150ms;
+  --duration-normal: 200ms;
+  --duration-slow: 250ms;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-card: var(--background-card);
+  --color-background-elevated: var(--background-elevated);
+
+  --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-foreground-subtle: var(--foreground-subtle);
+
+  --color-border: var(--border);
+  --color-border-subtle: var(--border-subtle);
+
+  --color-accent: var(--accent);
+  --color-accent-muted: var(--accent-muted);
+
+  --color-sentiment-bullish: var(--sentiment-bullish);
+  --color-sentiment-bearish: var(--sentiment-bearish);
+  --color-sentiment-neutral: var(--sentiment-neutral);
+
+  --color-confidence-high: var(--confidence-high);
+  --color-confidence-medium: var(--confidence-medium);
+  --color-confidence-low: var(--confidence-low);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* Monospace for data/numbers */
+[data-numeric] {
+  font-family: var(--font-geist-mono), monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Animation utilities */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in var(--duration-normal) ease-out;
+}
+
+.animate-slide-up {
+  animation: slide-up var(--duration-normal) ease-out;
+}
